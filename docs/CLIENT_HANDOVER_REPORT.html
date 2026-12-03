@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Client Handover &amp; Project Dossier — WearForensics AI</title>
+  <style>
+    :root {
+      --bg: #070b14;
+      --panel: #0d1424;
+      --border: #1e293b;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --cyan: #06b6d4;
+      --emerald: #10b981;
+      --amber: #f59e0b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 36px 28px 64px;
+    }
+    .hero {
+      background: linear-gradient(135deg, #0b1326 0%, #0f172a 60%, #082f49 100%);
+      border: 1px solid #1e3a5f;
+      border-radius: 16px;
+      padding: 32px;
+      margin-bottom: 28px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      background: rgba(6, 182, 212, 0.14);
+      color: #67e8f9;
+      border: 1px solid rgba(6, 182, 212, 0.35);
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 28px;
+      color: #f8fafc;
+    }
+    h2 {
+      color: #38bdf8;
+      font-size: 20px;
+      margin: 30px 0 12px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    h3 {
+      color: #f1f5f9;
+      font-size: 15px;
+      margin: 16px 0 6px;
+    }
+    p { margin: 8px 0; color: var(--text); }
+    .muted { color: var(--muted); font-size: 14px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin: 16px 0;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+    }
+    .kpi {
+      font-size: 24px;
+      font-weight: 700;
+      color: #38bdf8;
+      font-family: Consolas, monospace;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0 22px;
+      font-size: 14px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    th, td {
+      padding: 11px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      background: #0a101d;
+      color: #94a3b8;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    code {
+      background: #1e293b;
+      color: #7dd3fc;
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-family: Consolas, monospace;
+      font-size: 12.5px;
+    }
+    a { color: #38bdf8; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .callout {
+      background: rgba(16, 185, 129, 0.08);
+      border-left: 4px solid var(--emerald);
+      padding: 14px 18px;
+      border-radius: 8px;
+      margin: 18px 0;
+      font-size: 14px;
+    }
+    .print-bar {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .btn {
+      background: #0891b2;
+      color: #fff;
+      border: none;
+      padding: 9px 16px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn:hover { background: #06b6d4; }
+    @media print {
+      body { background: #ffffff; color: #0f172a; }
+      .hero, .card, table { background: #f8fafc; border-color: #cbd5e1; color: #0f172a; }
+      th { background: #e2e8f0; color: #334155; }
+      h1, h3, p, td { color: #0f172a; }
+      h2 { color: #0369a1; }
+      code { background: #e2e8f0; color: #0369a1; }
+      .print-bar { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="print-bar">
+      <button class="btn" onclick="window.print()">Print / Save as PDF</button>
+    </div>
+
+    <div class="hero">
+      <div class="badge">CLIENT HANDOVER &amp; TECHNICAL DOCUMENTATION • v1.0.0</div>
+      <h1>AI-Powered Wearable Device Forensics and Anomaly Detection System</h1>
+      <p class="muted">
+        <strong>Platform Name:</strong> WearForensics AI &nbsp;|&nbsp;
+        <strong>Delivery Modes:</strong> Standalone Offline Windows Desktop Software (<code>WearForensicsAI.exe</code>) + Full-Stack Web Application &nbsp;|&nbsp;
+        <strong>Repository:</strong> <a href="https://github.com/Sivani006/ai-wearable-device-forensics" target="_blank">github.com/Sivani006/ai-wearable-device-forensics</a>
+      </p>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <div class="muted">ML Ensemble Models</div>
+        <div class="kpi">5 Algorithms</div>
+        <div class="muted">IF, LOF, RF, Statistical &amp; Autoencoder</div>
+      </div>
+      <div class="card">
+        <div class="muted">Analysis Modes</div>
+        <div class="kpi">Dual-Mode</div>
+        <div class="muted">Offline Forensics + Real Live Devices</div>
+      </div>
+      <div class="card">
+        <div class="muted">Chain of Custody</div>
+        <div class="kpi">SHA-256</div>
+        <div class="muted">Immutable Evidence Vault &amp; Audit Log</div>
+      </div>
+      <div class="card">
+        <div class="muted">Desktop Software</div>
+        <div class="kpi">88.6 MB EXE</div>
+        <div class="muted">100% Offline Windows Application</div>
+      </div>
+    </div>
+
+    <h2>1. Why We Developed This System (Problem Statement)</h2>
+    <p>
+      Modern wearables—smartwatches, fitness bands, and health rings—store sensitive biometric, location,
+      authentication, and Bluetooth Low Energy (BLE) connection logs. Existing security tools fail in three areas:
+    </p>
+    <ul>
+      <li><strong>Forensic Blind Spot:</strong> Traditional endpoint tools monitor PCs and servers, ignoring wearable telemetry.</li>
+      <li><strong>Inconsistent Export Formats:</strong> Vendors export <code>.csv</code>, <code>.json</code>, <code>.log</code>, and <code>.txt</code> files with differing schemas.</li>
+      <li><strong>Rigid Rule-Based Detection &amp; Hardware Barriers:</strong> Static threshold rules cause false alarms and miss complex multi-factor anomalies, while many forensic tools demand expensive IoT hardware labs.</li>
+    </ul>
+    <p>
+      <strong>WearForensics AI</strong> solves these challenges by providing a dual-mode digital forensics suite that works
+      immediately offline with exported logs (zero hardware required) while supporting genuine, authorized live wearable interfaces.
+    </p>
+
+    <h2>2. Who Should Use It &amp; Real-World Use Cases</h2>
+    <table>
+      <thead>
+        <tr><th>Target Audience</th><th>Operational Use Case</th><th>Value Delivered</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Digital Forensics (DFIR) Investigators</strong></td>
+          <td>Inspect seized wearable exports (<code>.csv/.log/.json/.txt</code>), verify SHA-256 evidence hashes, and export case dossiers.</td>
+          <td>Court-ready chain of custody and full raw record traceability.</td>
+        </tr>
+        <tr>
+          <td><strong>SOC &amp; Incident Response Analysts</strong></td>
+          <td>Investigate brute-force PIN/login bursts, rogue BLE pairings, off-peak activity, and abnormal data exfiltration spikes.</td>
+          <td>Explainable AI (XAI) reasons + False Positive feedback triage.</td>
+        </tr>
+        <tr>
+          <td><strong>Enterprise IoT / BYOD Security</strong></td>
+          <td>Audit employee wearable Bluetooth connections and detect unrecognized/unregistered device identifiers.</td>
+          <td>Configurable sensitivity &amp; multi-device activity baselines.</td>
+        </tr>
+        <tr>
+          <td><strong>Healthcare &amp; Compliance Teams</strong></td>
+          <td>Preserve unmodified telemetry records and maintain tamper-evident audit logs for regulatory reviews.</td>
+          <td>RBAC roles (<code>admin</code>, <code>investigator</code>, <code>viewer</code>) + immutable audit trail.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>3. Why Choose WearForensics AI? (Key Advantages)</h2>
+    <ul>
+      <li><strong>Actual Machine Learning, Not Static If-Else Rules:</strong> Combines 5 Scikit-learn models on 15 engineered behavioral, temporal, and volumetric features.</li>
+      <li><strong>Forensically Responsible AI:</strong> Flags suspicious patterns with confidence scores and feature-level explanations—explicitly avoiding unverified claims of a confirmed cyberattack.</li>
+      <li><strong>Strict Honesty in Live Mode:</strong> Connects only via official user-authorized interfaces (Web Bluetooth GATT, USB ADB, Fitbit OAuth2 API, Companion Stream). Never simulates fake connections or fake live sensor telemetry.</li>
+      <li><strong>Zero-Setup Desktop Option:</strong> Runs as a standalone Windows <code>.exe</code> (like VLC) with no browser tabs, Python, or Node.js required on the client's machine.</li>
+    </ul>
+
+    <h2>4. How We Developed It (Technical Architecture)</h2>
+    <table>
+      <thead>
+        <tr><th>Layer</th><th>Technologies Used</th><th>Responsibility</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Desktop Shell</strong></td>
+          <td>PyWebView (Edge WebView2) + PyInstaller</td>
+          <td>Packages full React UI + FastAPI + ML Engine into standalone <code>WearForensicsAI.exe</code>.</td>
+        </tr>
+        <tr>
+          <td><strong>Frontend UI</strong></td>
+          <td>React 18, Tailwind CSS, Recharts, Lucide Icons</td>
+          <td>Dark cybersecurity theme, 8 sidebar modules, interactive charts, column mapper, triage inspector.</td>
+        </tr>
+        <tr>
+          <td><strong>Backend API</strong></td>
+          <td>Python 3.14, FastAPI, Pydantic v2, Uvicorn, PyJWT</td>
+          <td>REST &amp; WebSocket APIs, PBKDF2-HMAC-SHA256 auth, RBAC, secure file validation, HTML/JSON/CSV reports.</td>
+        </tr>
+        <tr>
+          <td><strong>AI / ML Engine</strong></td>
+          <td>Scikit-learn, Pandas, NumPy, SciPy, Joblib</td>
+          <td>Isolation Forest, Local Outlier Factor, Random Forest, Statistical Z-Score/Burst, Neural Autoencoder (MLP).</td>
+        </tr>
+        <tr>
+          <td><strong>Database &amp; Vault</strong></td>
+          <td>SQLAlchemy ORM (SQLite WAL / PostgreSQL ready)</td>
+          <td>Evidence metadata, investigations, events, audit logs, and unmodified byte-for-byte SHA-256 vault.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>5. Verified Testing &amp; ML Benchmark Results</h2>
+    <div class="callout">
+      <strong>Automated Verification Summary:</strong><br />
+      &bull; <strong>Pytest Suite:</strong> 7/7 test suites passed (Parsers, Custom Column Mapping, File Security Validation, SHA-256 Tamper Detection, ML Engine, End-to-End Offline API, RBAC, Live Adapter Honesty).<br />
+      &bull; <strong>Labelled ML Benchmark (<code>wearable_labelled_eval.csv</code>, 50 events):</strong> Precision <code>1.00</code> | Recall <code>1.00</code> | F1-Score <code>1.00</code> | Accuracy <code>1.00</code> | False Positive Rate <code>0.00</code> | ROC-AUC <code>1.00</code>.<br />
+      &bull; <strong>Client Demo Dataset (<code>client_demo_wearable_forensics.csv</code>):</strong> 45 total events analysed &rarr; 11 suspicious anomalies detected (1 Critical alert).
+    </div>
+
+    <h2>6. Client Quick-Start &amp; Delivery Links</h2>
+    <h3>Option A: Run Offline Desktop Software (Recommended for Clients)</h3>
+    <ol>
+      <li>Download <code>WearForensicsAI.exe</code> from GitHub Release v1.0.0:<br />
+          <a href="https://github.com/Sivani006/ai-wearable-device-forensics/releases/tag/v1.0.0" target="_blank">https://github.com/Sivani006/ai-wearable-device-forensics/releases/tag/v1.0.0</a>
+      </li>
+      <li>Double-click <code>WearForensicsAI.exe</code> (or run <code>Install_WearForensicsAI.bat</code> to create a Desktop shortcut).</li>
+      <li>Sign in with Investigator demo credentials: <code>investigator</code> / <code>Forensics@123</code> (Admin: <code>admin</code> / <code>Admin@123</code>).</li>
+      <li>Open <strong>Offline File Analysis</strong> and upload <code>sample_datasets/client_demo_wearable_forensics.csv</code> to explore Dashboard charts, XAI explanations, SHA-256 verification, and HTML/JSON/CSV report exports.</li>
+    </ol>
+
+    <h3>Option B: Run From Source (Developers)</h3>
+    <p>
+      Clone <a href="https://github.com/Sivani006/ai-wearable-device-forensics" target="_blank">https://github.com/Sivani006/ai-wearable-device-forensics</a>
+      and follow <code>README.md</code> or run <code>run_app.bat</code> on Windows.
+    </p>
+  </div>
+</body>
+</html>
