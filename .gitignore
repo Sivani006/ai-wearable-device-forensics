@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+backend/data/
+*.db
+*.joblib
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+.env
+
+# Build & Release binaries
+backend/build_tmp/
+backend/*.spec
+backend/app_icon.ico
+release/*.exe
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

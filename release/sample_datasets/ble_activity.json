@@ -1,0 +1,40 @@
+{
+  "events": [
+    {
+      "timestamp": "2026-12-01T09:10:00Z",
+      "device_id": "WATCH-JSON-01",
+      "device_type": "SmartWatch-OS",
+      "event_type": "HEART_RATE_SYNC",
+      "auth_status": "SUCCESS",
+      "bluetooth_mac": "AA:BB:CC:44:55:01",
+      "bluetooth_event": "BLE_SYNC",
+      "data_volume_bytes": 2100,
+      "connection_status": "SUCCESS",
+      "ip_or_gateway": "192.168.1.50"
+    },
+    {
+      "timestamp": "2026-12-01T12:25:00Z",
+      "device_id": "WATCH-JSON-01",
+      "device_type": "SmartWatch-OS",
+      "event_type": "STEP_SYNC",
+      "auth_status": "SUCCESS",
+      "bluetooth_mac": "AA:BB:CC:44:55:01",
+      "bluetooth_event": "BLE_SYNC",
+      "data_volume_bytes": 1950,
+      "connection_status": "SUCCESS",
+      "ip_or_gateway": "192.168.1.50"
+    },
+    {
+      "timestamp": "2026-12-02T03:02:11Z",
+      "device_id": "UNKNOWN-BLE-09",
+      "device_type": "Unregistered-BLE",
+      "event_type": "BLUETOOTH_EVENT",
+      "auth_status": "FAILED",
+      "bluetooth_mac": "DE:AD:BE:EF:00:09",
+      "bluetooth_event": "UNEXPECTED_PAIRING",
+      "data_volume_bytes": 12582912,
+      "connection_status": "FAILED",
+      "ip_or_gateway": "45.155.205.12"
+    }
+  ]
+}
